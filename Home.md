@@ -9,6 +9,7 @@ Install
 - brew install python@3.9
 - brew install docker docker-buildx docker-compose kubectl kubectx
 - brew install colima
+- brew install postgresql
 
 Using Containers
 - colima start --cpu 4 --memory 8 --disk 200
