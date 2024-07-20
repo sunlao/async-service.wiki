@@ -29,6 +29,10 @@ pip install -r requirements.txt
 pip install -r requirements-test.txt
 ```
 
+## Testing
+
+We use [pytest](https://docs.pytest.org/en/latest/getting-started.html) and [tox](https://tox.readthedocs.io/en/latest/) to facilitate local testing. Tox will also assert linting, verify code style, format code, execute code coverage reports and check for safety.
+
 ## Linting and Code Style
 
 Linting and code style guidelines. One of the easiest ways to align on linting and code style is when a team agrees to use the same tools that are easy to configure the same way. We encourage [VS Code](https://code.visualstudio.com/) to facilitate code style, linting and pair programming.
@@ -47,19 +51,16 @@ use `make lint_local` to execute [pycodestyle](https://pypi.org/project/pycodest
 
 ## Testing
 
-We use [pytest](https://docs.pytest.org/en/latest/getting-started.html) and [tox](https://tox.readthedocs.io/en/latest/) to facilitate local testing. Tox will also assert linting, verify code style, execute code coverage reports and check for safety. 
+- Tests are stored in a `tests/pytest/` folder. 
+- Fixtures used to support tox tests are stored in `tests/fixtures`.
 
-Tests are stored in a `tests/pytest/` folder. 
-
-[Fixtures](https://docs.pytest.org/en/latest/fixture.html) are pytest abstractions for a particular type of reusable test code. 
-
-Fixtures used to support tox tests are stored in `tests/fixtures`.
+[Fixtures](https://docs.pytest.org/en/latest/fixture.html) are pytest abstractions for reusable test components
 
 ### Code Coverage
 
-This repo uses [codecoverage](https://coverage.readthedocs.io/en/v4.5.x/) to facilitate testing coverage. Each tox execution currently overwrites an HTML coverage report to `tests/codecoverage/index.html`
+[codecoverage](https://coverage.readthedocs.io/en/v4.5.x/) is used facilitate testing coverage. Each tox execution currently overwrites an HTML coverage report to `tests/codecoverage/index.html`
 
-Code Coverage Report Exclusions We can use the comment `# pragma: no cover` to mark lines that of code that will be reported as excluded
+For code coverage exclusions We can use the comment `# pragma: no cover` to mark lines that of code that will be reported as excluded
 
 
 ### Safety
