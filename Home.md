@@ -51,14 +51,14 @@ use `make lint_local` to execute [pycodestyle](https://pypi.org/project/pycodest
 
 ### Tests
 
-- Tests are stored in a `tests/pytest/` folder. 
-- Fixtures used to support tox tests are stored in `tests/fixtures`.
+- Tests are stored in `tests/pytest/` 
+- Fixtures used to support tox tests are stored in `tests/fixtures`
 
 [Fixtures](https://docs.pytest.org/en/latest/fixture.html) are pytest abstractions for reusable test components
 
 ### Code Coverage
 
-[codecoverage](https://coverage.readthedocs.io/en/v4.5.x/) is used facilitate testing coverage. Each tox execution currently overwrites an HTML coverage report to `tests/codecoverage/index.html`
+[codecoverage](https://coverage.readthedocs.io/en/v4.5.x/) is used facilitate testing coverage. Each tox execution overwrites an HTML coverage report to `tests/codecoverage/index.html`.  This folder is in .gitignore. 
 
 For code coverage exclusions We can use the comment `# pragma: no cover` to mark lines that of code that will be reported as excluded
 
