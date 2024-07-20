@@ -73,5 +73,5 @@ We use
 We can also use [MAKE](https://opensource.com/article/18/8/what-how-makefile) to manage safety execution. 
 
 ```SHELL
-make local_safety
+make safety_local
 ```
