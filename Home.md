@@ -33,7 +33,7 @@ pip install -r requirements-test.txt
 
 We use [pytest](https://docs.pytest.org/en/latest/getting-started.html) and [tox](https://tox.readthedocs.io/en/latest/) to facilitate local testing. Tox will also assert linting, verify code style, format code, execute code coverage reports and check for safety.
 
-## Linting and Code Style
+### Linting and Code Style
 
 Linting and code style guidelines. One of the easiest ways to align on linting and code style is when a team agrees to use the same tools that are easy to configure the same way. We encourage [VS Code](https://code.visualstudio.com/) to facilitate code style, linting and pair programming.
 
@@ -49,7 +49,7 @@ The intent is to align [Pep8](https://www.python.org/dev/peps/pep-0008/) standar
 
 use `make lint_local` to execute [pycodestyle](https://pypi.org/project/pycodestyle/), [pylint](https://pypi.org/project/pylint/) and [black](https://pypi.org/project/black/). Configurations for these files are stored in tox.
 
-## Testing
+### Tests
 
 - Tests are stored in a `tests/pytest/` folder. 
 - Fixtures used to support tox tests are stored in `tests/fixtures`.
