@@ -13,6 +13,7 @@ Install
 Using Containers
 - colima start --cpu 4 --memory 8 --disk 200
 - colima stop
+- docker ps
 
 Fix Containers
 - colima delete
