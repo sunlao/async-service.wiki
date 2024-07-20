@@ -45,7 +45,7 @@ We recommend these extensions for a consistent experience
 * Python
 * YAML
 
-The intent is to align [Pep8](https://www.python.org/dev/peps/pep-0008/) standards and python best practices. We use [MAKE](https://opensource.com/article/18/8/what-how-makefile) to manage lint execution.
+The intent is to align [Pep8](https://www.python.org/dev/peps/pep-0008/) standards and python best practices. We can also use [MAKE](https://opensource.com/article/18/8/what-how-makefile) to manage lint execution.
 
 use `make lint_local` to execute [pycodestyle](https://pypi.org/project/pycodestyle/), [pylint](https://pypi.org/project/pylint/) and [black](https://pypi.org/project/black/). Configurations for these files are stored in tox.
 
@@ -69,3 +69,9 @@ We use
 
 - [Bandit](https://pypi.org/project/bandit/) for security oriented static analyser for python code
 - [Safety](https://pypi.org/project/safety/) Checks installed dependencies for known vulnerabilities and licenses
+
+We can also use [MAKE](https://opensource.com/article/18/8/what-how-makefile) to manage safety execution. 
+
+'''SHELL
+make local_safety
+'''
