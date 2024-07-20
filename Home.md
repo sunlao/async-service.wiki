@@ -41,23 +41,30 @@ We recommend these extensions for a consistent experience
 * Python
 * YAML
 
-The intent is to align [Pep8](https://www.python.org/dev/peps/pep-0008/) standards and python best practices. We want standards that can be enforced in a CICD pipeline. We use [MAKE](https://opensource.com/article/18/8/what-how-makefile) to manage lint execution.
+The intent is to align [Pep8](https://www.python.org/dev/peps/pep-0008/) standards and python best practices. We use [MAKE](https://opensource.com/article/18/8/what-how-makefile) to manage lint execution.
 
-use `make lint` as part of the CICD pipeline too execute [pycodestyle](https://pypi.org/project/pycodestyle/), [pylint](https://pypi.org/project/pylint/) and [black](https://pypi.org/project/black/). Configurations for these files are stored in tox. Tox can also be used for local development as well.
+use `make lint_local` to execute [pycodestyle](https://pypi.org/project/pycodestyle/), [pylint](https://pypi.org/project/pylint/) and [black](https://pypi.org/project/black/). Configurations for these files are stored in tox.
 
 ## Testing
 
-We use [pytest](https://docs.pytest.org/en/latest/getting-started.html) and [tox](https://tox.readthedocs.io/en/latest/) to facilitate local testing. Tox will assert linting, verify code style and executing code coverage reports. Tests are stored in a `tests/` folder. [Fixtures](https://docs.pytest.org/en/latest/fixture.html) are pytest abstractions for a particular type of reusable test code. Fixtures used to support tox tests are stored in `tests/fixtures`.
+We use [pytest](https://docs.pytest.org/en/latest/getting-started.html) and [tox](https://tox.readthedocs.io/en/latest/) to facilitate local testing. Tox will also assert linting, verify code style, execute code coverage reports and check for safety. 
 
-### Execution
+Tests are stored in a `tests/pytest/` folder. 
 
-* Execute the command `tox` from root of the repo directory to assert all tests.
-* Execute the command `tox tests/tox_tests/test_med*` from root of the repo directory to assert just medium tests.
-* Execute the command `tox tests/tox_tests/test_lrg*` from root of the repo directory to assert just large tests.
-* Execute the command `tox tests/tox_tests/[file name]` from root of the repo directory to assert just a single test
+[Fixtures](https://docs.pytest.org/en/latest/fixture.html) are pytest abstractions for a particular type of reusable test code. 
+
+Fixtures used to support tox tests are stored in `tests/fixtures`.
 
 ### Code Coverage
 
-This repo uses [codecoverage](https://coverage.readthedocs.io/en/v4.5.x/) to facilitate testing coverage. One Hundred percent code coverage is expected. Each tox execution currently overwrites an HTML coverage report to `tests/codecoverage/index.html`
+This repo uses [codecoverage](https://coverage.readthedocs.io/en/v4.5.x/) to facilitate testing coverage. Each tox execution currently overwrites an HTML coverage report to `tests/codecoverage/index.html`
 
-### Code Coverage Report Exclusions We can use the comment `# pragma: no cover` to mark lines that of code that will be reported as excluded
+Code Coverage Report Exclusions We can use the comment `# pragma: no cover` to mark lines that of code that will be reported as excluded
+
+
+### Safety
+
+We use 
+
+- [Bandit](https://pypi.org/project/bandit/) for security oriented static analyser for python code
+- [Safety](https://pypi.org/project/safety/) Checks installed dependencies for known vulnerabilities and licenses
