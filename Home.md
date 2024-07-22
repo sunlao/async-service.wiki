@@ -2,16 +2,16 @@
 
 ## Mac Pre-Req
 
-Assumptions:
+### Assumptions:
 - Homebrew and associated development tools are installed
 
-Install
+### Install
 - brew install python@3.11
 - brew install docker docker-buildx docker-compose kubectl kubectx
 - brew install colima
 - brew install postgresql
 
-Using Containers
+### Using Containers
 - colima start --cpu 4 --memory 8 --disk 200
 - colima stop
 - docker ps
