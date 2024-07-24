@@ -62,6 +62,7 @@ use `make lint_local` to execute [pycodestyle](https://pypi.org/project/pycodest
 
 For code coverage exclusions We can use the comment `# pragma: no cover` to mark lines that of code that will be reported as excluded
 
+pipeline codecoverage report is saved [HERE](https://sunlao.github.io/async-service/)
 
 ### Safety
 
