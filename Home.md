@@ -6,7 +6,7 @@
 - Homebrew and associated development tools are installed
 
 ### Install
-- brew install python@3.11
+- brew install python@3.12
 - brew install docker docker-buildx docker-compose kubectl kubectx
 - brew install colima
 - brew install postgresql
@@ -22,7 +22,7 @@ Fix Containers
 ## Virtual Environments 
 
 ```shell
-python3.11 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
